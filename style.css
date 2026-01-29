@@ -1,0 +1,31 @@
+body {
+    background-image: url(image/kenrick-mills-1h2Pg97SXfA-unsplash.jpg);
+    margin: 0%;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 1);
+    height: 150px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.clock{
+    font-family: sans-serif,Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;
+}
+
+#timeformat{
+    
+    font-size: 17px;
+    position:absolute;
+    padding: 4px;
+
+}
